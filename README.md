@@ -13,7 +13,7 @@ Residents along the **Agbado Oja / Agbado Station** corridor report that the roa
 ## 2. Primary Evidence Collected
 
 ### Artifact A: Official Government Project Signboard (`549162.jpg`)
-![Official Ogun State Project Signboard](549162.jpg)
+![Official Ogun State Project Signboard](484582a74896eeae579af1514606eb05.jpg)
 
 Extracted primary details visible on the signboard:
 * **Government:** Ogun State Government of Nigeria (featuring Governor Prince Dapo Abiodun, MFR)
@@ -23,7 +23,7 @@ Extracted primary details visible on the signboard:
 * **Contract Duration:** 18 Months
 
 ### Artifact B: Ground-Level Road Condition (`549160.jpg`)
-![Agbado Station Road Condition](549160.jpg)
+![Agbado Station Road Condition](FB_IMG_1798283396549.jpg)
 
 Observed conditions:
 * Severe erosion trenching and standing water across the carriageway.
